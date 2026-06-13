@@ -1,0 +1,106 @@
+2026-06-13 00:11:57.360 [main] INFO  com.framework.listeners.TestListener - ===== TEST SUITE STARTED: Surefire test =====
+2026-06-13 00:11:57.501 [main] INFO  com.framework.reports.ExtentManager - ExtentReports initialised: reports/ExtentReport.html
+2026-06-13 00:11:57.530 [main] INFO  com.framework.tests.TC067_DemoQATest - ========== START: tc067_DemoQA138Steps | Browser:  ==========
+2026-06-13 00:11:57.532 [main] INFO  com.framework.config.ConfigReader - Configuration loaded from: src/main/resources/config.properties
+2026-06-13 00:11:57.532 [main] WARN  com.framework.driver.DriverManager - Unknown browser '' — defaulting to Chrome
+2026-06-13 00:11:57.922 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.115 (resolved driver for Chrome 149)
+2026-06-13 00:11:57.954 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\ganesh.r1\.cache\selenium\chromedriver\win64\149.0.7827.115\chromedriver.exe
+2026-06-13 00:11:59.170 [main] INFO  com.framework.driver.DriverManager - Driver initialised:  | Thread: main
+2026-06-13 00:11:59.177 [main] INFO  com.framework.listeners.TestListener - ----- Test Started: tc067_DemoQA138Steps -----
+2026-06-13 00:12:01.108 [main] INFO  com.framework.utils.ExcelUtils - readMultiBlockSheet: read 54 data rows from 'Test Data' sheet in testdata/walnut-test-cases-selected-2026-06-12.xlsx
+2026-06-13 00:12:01.123 [main] INFO  com.framework.pages.actions.DemoQAActions - Navigating to: https://demoqa.com
+2026-06-13 00:12:04.841 [main] INFO  com.framework.reports.ExtentManager - [INFO] Navigated to: https://demoqa.com
+2026-06-13 00:12:04.900 [main] INFO  com.framework.reports.ExtentManager - [PASS] [ASSERT TRUE] Elements link should be visible
+2026-06-13 00:12:04.900 [main] INFO  com.framework.reports.ExtentManager - [PASS] Elements link is visible on home page
+2026-06-13 00:12:04.968 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.xpath: //h5[normalize-space()='Elements']
+2026-06-13 00:12:05.068 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked on Elements card
+2026-06-13 00:12:05.068 [main] INFO  com.framework.pages.actions.DemoQAActions - Navigating to: https://demoqa.com/text-box
+2026-06-13 00:12:05.998 [main] INFO  com.framework.reports.ExtentManager - [INFO] Navigated to Text Box page
+2026-06-13 00:12:06.192 [main] INFO  com.framework.pages.actions.DemoQAActions - getText from By.xpath: //h1[contains(@class,'text-center')] | //*[contains(@class,'main-header')]: 'Text Box'
+2026-06-13 00:12:06.192 [main] INFO  com.framework.reports.ExtentManager - [PASS] [ASSERT CONTAINS] Page heading should contain: Text Box | Contains: 'Text Box'
+2026-06-13 00:12:06.192 [main] INFO  com.framework.reports.ExtentManager - [PASS] Page heading contains: Text Box
+2026-06-13 00:12:06.192 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.id: userName
+2026-06-13 00:12:06.240 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Full Name Field
+2026-06-13 00:12:06.242 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Type 'Ganesh' into: By.id: userName
+2026-06-13 00:12:06.358 [main] INFO  com.framework.reports.ExtentManager - [INFO] Entered full name: Ganesh
+2026-06-13 00:12:06.358 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.xpath: //input[contains(@aria-label,'Email') or contains(@placeholder,'Email') or @id='userEmail']
+2026-06-13 00:12:06.405 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Email Field
+2026-06-13 00:12:06.405 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Type 'abc@gmail.com' into: By.xpath: //input[contains(@aria-label,'Email') or contains(@placeholder,'Email') or @id='userEmail']
+2026-06-13 00:12:06.527 [main] INFO  com.framework.reports.ExtentManager - [INFO] Entered email: abc@gmail.com
+2026-06-13 00:12:06.527 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.xpath: //textarea[contains(@aria-label,'Current Address') or contains(@placeholder,'Current Address') or @id='currentAddress']
+2026-06-13 00:12:06.605 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Current Address Field
+2026-06-13 00:12:06.605 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Type 'banglore' into: By.xpath: //textarea[contains(@aria-label,'Current Address') or contains(@placeholder,'Current Address') or @id='currentAddress']
+2026-06-13 00:12:06.689 [main] INFO  com.framework.reports.ExtentManager - [INFO] Entered current address: banglore
+2026-06-13 00:12:06.697 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.id: permanentAddress
+2026-06-13 00:12:06.754 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Permanent Address Field
+2026-06-13 00:12:06.755 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Type 'india' into: By.id: permanentAddress
+2026-06-13 00:12:06.835 [main] INFO  com.framework.reports.ExtentManager - [INFO] Entered permanent address: india
+2026-06-13 00:12:06.835 [main] INFO  com.framework.pages.actions.DemoQAActions - JS Click: By.xpath: //button[contains(text(),'Submit') or contains(@aria-label,'Submit')]
+2026-06-13 00:12:06.940 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Submit Button
+2026-06-13 00:12:07.125 [main] INFO  com.framework.pages.actions.DemoQAActions - getText from By.id: name: 'Name:Ganesh'
+2026-06-13 00:12:07.125 [main] INFO  com.framework.reports.ExtentManager - [PASS] [ASSERT CONTAINS] Name output should contain: Name:Ganesh | Contains: 'Name:Ganesh'
+2026-06-13 00:12:07.125 [main] INFO  com.framework.reports.ExtentManager - [PASS] Name output contains: Name:Ganesh
+2026-06-13 00:12:07.274 [main] INFO  com.framework.reports.ExtentManager - [PASS] [ASSERT TRUE] Email output should be visible
+2026-06-13 00:12:07.274 [main] INFO  com.framework.reports.ExtentManager - [PASS] Email output is visible
+2026-06-13 00:12:07.274 [main] INFO  com.framework.pages.actions.DemoQAActions - Navigating to: https://demoqa.com/checkbox
+2026-06-13 00:12:07.710 [main] INFO  com.framework.reports.ExtentManager - [INFO] Navigated to Check Box page
+2026-06-13 00:12:07.710 [main] INFO  com.framework.pages.actions.DemoQAActions - Click: By.cssSelector: .rc-tree-switcher
+2026-06-13 00:12:08.088 [main] INFO  com.framework.reports.ExtentManager - [INFO] Clicked Tree Switcher (expand all)
+2026-06-13 00:12:18.152 [main] ERROR com.framework.reports.ExtentManager - [FAIL] [ASSERT FAIL] Check Box heading should be visible | Condition was false
+2026-06-13 00:12:18.162 [main] WARN  com.framework.listeners.RetryAnalyzer - Retrying test 'tc067_DemoQA138Steps' — attempt 1 of 1
+2026-06-13 00:12:18.162 [main] WARN  com.framework.listeners.TestListener - [SKIP] tc067_DemoQA138Steps | Reason: Check Box heading should be visible expected [true] but found [false]
+2026-06-13 00:12:18.166 [main] WARN  com.framework.reports.ExtentManager - [SKIP] Test skipped: Check Box heading should be visible expected [true] but found [false]
+2026-06-13 00:12:18.168 [main] WARN  com.framework.tests.TC067_DemoQATest - TEST SKIPPED: tc067_DemoQA138Steps
+2026-06-13 00:12:18.473 [main] INFO  com.framework.driver.DriverManager - Driver quit successfully | Thread: main
+2026-06-13 00:12:18.473 [main] INFO  com.framework.tests.TC067_DemoQATest - ========== END: tc067_DemoQA138Steps ==========
+2026-06-13 00:12:18.475 [main] INFO  com.framework.tests.TC067_DemoQATest - ========== START: tc067_DemoQA138Steps | Browser:  ==========
+2026-06-13 00:12:18.475 [main] WARN  com.framework.driver.DriverManager - Unknown browser '' — defaulting to Chrome
+2026-06-13 00:12:18.488 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 149.0.7827.115 (resolved driver for Chrome 149)
+2026-06-13 00:12:18.493 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\ganesh.r1\.cache\selenium\chromedriver\win64\149.0.7827.115\chromedriver.exe
+2026-06-13 00:12:19.137 [main] INFO  com.framework.driver.DriverManager - Driver initialised:  | Thread: main
+2026-06-13 00:12:19.140 [main] INFO  com.framework.listeners.TestListener - ----- Test Started: tc067_DemoQA138Steps -----
+2026-06-13 00:12:19.670 [main] INFO  com.framework.utils.ExcelUtils - readMultiBlockSheet: read 54 data rows from 'Test Data' sheet in testdata/walnut-test-cases-selected-2026-06-12.xlsx
+2026-06-13 00:12:19.670 [main] INFO  com.framework.pages.actions.DemoQAActions - Navigating to: https://demoqa.com
+2026-06-13 00:12:23.994 [main] INFO  com.framework.reports.ExtentManager - [INFO] Navigated to: https://demoqa.com
+2026-06-13 00:12:24.006 [main] ERROR com.framework.listeners.TestListener - [FAIL] tc067_DemoQA138Steps | Error: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1c2098cca79ef74df480655a9addeea3, findElement {value=//a[normalize-space(.)='Elements'] | //a[normalize-space(.)='Elements' and contains(@href,'/elements')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\ganesh.r1\AppData\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65183}, goog:processID: 8220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65183/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c2098cca79ef74df480655a9addeea3
+2026-06-13 00:12:24.022 [main] ERROR com.framework.utils.ScreenshotUtils - Failed to capture screenshot for 'tc067_DemoQA138Steps': no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1c2098cca79ef74df480655a9addeea3, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\ganesh.r1\AppData\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65183}, goog:processID: 8220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65183/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c2098cca79ef74df480655a9addeea3
+2026-06-13 00:12:24.025 [main] ERROR com.framework.reports.ExtentManager - [FAIL] Test failed: org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1c2098cca79ef74df480655a9addeea3, findElement {value=//a[normalize-space(.)='Elements'] | //a[normalize-space(.)='Elements' and contains(@href,'/elements')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\ganesh.r1\AppData\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65183}, goog:processID: 8220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65183/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c2098cca79ef74df480655a9addeea3
+2026-06-13 00:12:24.029 [main] ERROR com.framework.tests.TC067_DemoQATest - TEST FAILED: tc067_DemoQA138Steps
+2026-06-13 00:12:24.036 [main] ERROR com.framework.utils.ScreenshotUtils - Failed to capture screenshot for 'tc067_DemoQA138Steps': no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '26.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1c2098cca79ef74df480655a9addeea3, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.115 (daf70f9ddee..., userDataDir: C:\Users\ganesh.r1\AppData\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65183}, goog:processID: 8220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65183/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c2098cca79ef74df480655a9addeea3
+2026-06-13 00:12:24.153 [main] INFO  com.framework.driver.DriverManager - Driver quit successfully | Thread: main
+2026-06-13 00:12:24.153 [main] INFO  com.framework.tests.TC067_DemoQATest - ========== END: tc067_DemoQA138Steps ==========
+2026-06-13 00:12:24.172 [main] INFO  com.framework.listeners.TestListener - ===== TEST SUITE FINISHED: Surefire test =====
+2026-06-13 00:12:24.172 [main] INFO  com.framework.listeners.TestListener - Passed: 0 | Failed: 1 | Skipped: 1
+2026-06-13 00:12:24.404 [main] INFO  com.framework.reports.ExtentManager - ExtentReports flushed successfully

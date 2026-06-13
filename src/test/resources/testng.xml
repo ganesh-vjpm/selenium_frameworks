@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    Main TestNG Suite — runs all test cases
+    Run: mvn test -Dsurefire.suiteXmlFiles=src/test/resources/testng.xml
+    Override browser: mvn test -Dbrowser=firefox
+    Parallel: change parallel="methods" thread-count="4" for parallel execution
+-->
+<suite name="Selenium Automation Suite" verbose="1" parallel="false" thread-count="1">
+
+    <listeners>
+        <listener class-name="com.framework.listeners.TestListener"/>
+    </listeners>
+
+    <!-- Smoke Tests -->
+    <test name="Smoke Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.framework.tests.TC065_GlobalSQATest"/>
+        </classes>
+    </test>
+
+    <!-- Regression Tests -->
+    <test name="DemoQA Regression" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.framework.tests.TC067_DemoQATest"/>
+        </classes>
+    </test>
+
+    <test name="OrangeHRM Control Flow Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.framework.tests.TC068_OrangeHRMTest"/>
+        </classes>
+    </test>
+
+    <test name="AutomationExercise E2E Tests" preserve-order="true">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.framework.tests.TC066_AutomationExerciseTest"/>
+        </classes>
+    </test>
+
+</suite>
